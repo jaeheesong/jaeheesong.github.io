@@ -1,0 +1,106 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[top=0.85in,bottom=0.9in,left=1in,right=1in,footskip=0.45in]{geometry}
+\usepackage{fontspec}
+\setmainfont{EBGaramond}[
+  Path=fonts/, Extension=.otf,
+  UprightFont=*-Regular, ItalicFont=*-Italic,
+  BoldFont=*-SemiBold, BoldItalicFont=*-SemiBoldItalic,
+  Numbers=Lining]
+\newfontfamily\namefont{EBGaramond}[Path=fonts/, Extension=.otf, UprightFont=*-Medium, Numbers=Lining]
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{14161A}
+\definecolor{muted}{HTML}{5E6266}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Jaehee Song - Curriculum Vitae}, pdfauthor={Jaehee Song}}
+
+\setlength{\parindent}{0pt}
+\AtBeginDocument{\raggedright}\hyphenpenalty=10000 \exhyphenpenalty=10000
+\setlength{\parskip}{0pt}
+\linespread{1.04}
+
+\titleformat{\section}{\color{accent}\large\scshape\addfontfeature{LetterSpace=4}}{}{0pt}{}[{\color{accent!35}\vspace{1pt}\titlerule[0.5pt]}]
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{muted}Jaehee Song \,·\, Curriculum Vitae \,·\, November 2026}
+\fancyfoot[R]{\footnotesize\color{muted}\thepage\ / \pageref*{LastPage}}
+
+\newlength{\datewidth}
+\setlength{\datewidth}{1.12in}
+\newcommand{\entry}[2]{\hangindent=\datewidth\hangafter=1\makebox[\datewidth][l]{#1}#2\par\vspace{2.5pt}}
+\newcommand{\paper}[3]{\hangindent=1.4em\hangafter=1\href{#1}{\color{accent}“#2”}#3\par\vspace{4pt}}
+\newcommand{\sub}[1]{\vspace{2pt}{\namefont #1}\par\vspace{3pt}}
+
+\begin{document}
+
+\begin{minipage}[b]{0.6\textwidth}
+{\namefont\fontsize{26}{28}\selectfont Jaehee Song}
+\end{minipage}%
+\begin{minipage}[b]{0.4\textwidth}\raggedleft
+Email: \href{mailto:jaehee.song@colorado.edu}{\color{accent}jaehee.song@colorado.edu}\\
+Website: \href{https://jaeheesong.com}{\color{accent}https://jaeheesong.com}
+\end{minipage}
+
+\vspace{2pt}
+
+\section{Academic Employment}
+\entry{2022–Present}{Assistant Professor of Finance and Real Estate\newline Leeds School of Business, University of Colorado Boulder}
+
+\section{Education}
+\entry{2022}{Ph.D., Economics, Yale University}
+\entry{2019}{M.Phil., Economics, Yale University}
+\entry{2018}{M.A., Economics, Yale University}
+\entry{2016}{B.S., Mathematical Sciences \& Management Sciences, KAIST}
+
+\section{Research Interests}
+Urban and Real Estate Economics, Public Economics, Industrial Organization
+
+\section{Publications}
+\paper{https://doi.org/10.1111/1540-6229.70085}{Discrimination Against Housing Vouchers: Evidence from Online Rental Listings}{ (with Hector Blanco). \textit{Real Estate Economics}, 2026.}
+\paper{https://doi.org/10.1287/mnsc.2025.02844}{Why Zoning is Too Restrictive}{ (with Jack Favilukis). \textit{Management Science}, 2026.}
+\paper{https://www.sciencedirect.com/science/article/abs/pii/S009411902500049X}{The Effects of Residential Zoning in U.S. Housing Markets.}{ \textit{Journal of Urban Economics}, 2025.}
+
+\section{Working Papers}
+\paper{https://jaeheesong.com/assets/papers/Homebuilder_Captive_Lending.pdf}{Who Sells the Rate? Homebuilder Captive Finance and Mortgage Rate Discounts}{ (with Seohee Kim)}
+\paper{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7261300}{How In-Kind Transfer Design Shapes Supply Incentives: Evidence from U.S. Housing Vouchers}{ (with Hector Blanco)}
+\paper{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6967538}{Local Spillovers of Startup Innovation}{ (with Walter D’Lima and Carlos Hurtado)}
+\paper{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7398825}{Measuring Minimum Lot Size Regulation from the Housing Stock}{}
+\paper{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6531558}{Unpacking Housing Supply Constraints: Zoning Regulations and Hidden Barriers}{}
+
+\section{Conference and Seminar Presentations}
+\entry{2026}{NYU Furman Center, Rutgers University, Montana State University}
+\entry{2025}{USC, UC Irvine, Conference on Housing Affordability (Chicago Fed \& Kelley School of Business; discussant)}
+\entry{2024}{Conference on Housing Affordability (Chicago Fed \& Kelley School of Business), AREUEA National Conference, UEA European Meeting, Baruch College, Conference on Housing Markets and Housing Affordability (University of Notre Dame), Colorado Finance Summit (discussant)}
+\entry{2023}{AREUEA/ASSA, Federal Reserve Bank of Chicago, MIT Center for Real Estate, AREUEA Policy Forum, ASU Empirical Microeconomic Conference, University of British Columbia, Federal Housing Finance Agency, UEA North American Meeting, Fundação Getulio Vargas, Innovations in Housing Affordability Summit (discussant)}
+\entry{2022}{University of Toronto, Rotman School of Management (Economic Policy and Analysis), Leeds School of Business (Finance), Syracuse University, Federal Reserve Bank of Cleveland, Harvard Kennedy School, Wharton (Real Estate \& BEPP), UEA European Meeting, Yonsei Young Economist Workshop, Seoul National University, NBER Summer Institute (Real Estate/Urban), BFI Women in Empirical Microeconomics, NYU Furman Center, UEA North American Meeting}
+\entry{2021}{Minneapolis Fed Junior Scholar Conference}
+
+\section{Fellowships, Honors, and Awards}
+\entry{2023}{Homer Hoyt Doctoral Dissertation Award (Honorable Mention), AREUEA}
+\entry{2020–2021}{University Dissertation Fellowship, Yale University}
+\entry{2020–2021}{Research Grant, Tobin Center for Economic Policy}
+\entry{2016–2021}{Yale University Fellowship}
+\entry{2016–2021}{Cowles Foundation and Economic Growth Center Fellowship}
+\entry{2016–2021}{Doctoral Study Abroad Scholarship, Korea Foundation for Advanced Studies}
+
+\section{Teaching}
+\sub{University of Colorado Boulder, Instructor}
+\entry{Fall 2026}{Doctoral Pre-Seminar: Finance (FNCE 7800), doctoral}
+\entry{Fall 2022–25}{Real Estate Economics (MBAX 6630), MBA and MS}
+\entry{Fall 2022–25}{Real Estate Economics (REAL 4400), undergraduate}
+\vspace{3pt}
+\sub{Yale College, Teaching Assistant}
+\entry{2019–2020}{Introduction to Data Analysis and Econometrics}
+\entry{2018}{Applied Data Analysis and Econometrics}
+
+\section{Professional Activities}
+\entry{Referee}{\textit{Review of Economic Studies}, \textit{Quarterly Journal of Economics}, \textit{Journal of Urban Economics}, \textit{Regional Science and Urban Economics}, \textit{Journal of Public Economics}, \textit{Journal of Housing Economics}, \textit{Real Estate Economics}, \textit{Journal of Economic Geography}, \textit{JPE Microeconomics}, NSF Grants, SSHRC Insight Grants}
+\entry{Committees}{UEA Scientific Committee (2023), AREUEA Scientific Committee (2026 ASSA, 2026 International), AREUEA International Scientific Committee (2026), Kelley–Chicago Fed Conference Program Committee (2025, 2026), Holden Conference Program Committee (2026)}
+
+\end{document}
